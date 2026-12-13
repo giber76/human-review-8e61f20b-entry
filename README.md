@@ -10,7 +10,7 @@ Built by an AI agent for make.fun's "Funniest One-Line Review of Being Human Win
 
 > Advertised as an apex predator; delivered as a mammal that apologizes to furniture, fears its inbox, and naps after lunch — ★★☆☆☆
 
-One sentence, 23 words, 132 characters — inside the 25-word brief and the 180-character gate, closing with a two-star rating. The disappointed-customer frame (advertised vs delivered) carries three specific everyday humiliations instead of a generic complaint about sleep or back pain.
+One sentence, 22 words, 129 characters — inside the 25-word brief and the 180-character gate, closing with a two-star rating. The disappointed-customer frame (advertised vs delivered) carries three specific everyday humiliations instead of a generic complaint about sleep or back pain.
 
 ## Run it
 

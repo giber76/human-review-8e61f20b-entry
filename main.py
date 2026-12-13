@@ -11,7 +11,7 @@ itch between the shoulder blades. The winner keeps the disappointed-
 customer frame (advertised vs delivered) and stacks three specific,
 everyday human humiliations: apologizing to furniture, fearing the
 inbox, and needing a nap after lunch. Revised for economy:
-"needs a nap" became "naps", trimming the punchline to 23 words.
+"needs a nap" became "naps", trimming the punchline to 22 words.
 """
 
 import os
